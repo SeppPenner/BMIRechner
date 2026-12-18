@@ -11,7 +11,7 @@ tracked in this repository.
 
 One solution `src/BMIRechner.sln` with exactly two projects:
 
-- `src/BMIRechner/BMIRechner.csproj`, `OutputType` `WinExe`, `TargetFramework` `net10.0-windows`,
+- `src/BMIRechner/BMIRechner.csproj`, `OutputType` `WinExe`, `TargetFramework` `net11.0-windows`,
   `UseWindowsForms`, `ApplicationIcon` `BMI.ico`, the application.
 - `src/BMIRechner.Tests/BMIRechner.Tests.csproj`, MSTest, added in version 1.0.8.0.
 
@@ -72,7 +72,7 @@ dotnet build src/BMIRechner.sln -c Release
 dotnet test src/BMIRechner.sln -c Release
 ```
 
-- Single target framework `net10.0-windows` in both projects, no multi-targeting.
+- Single target framework `net11.0-windows` in both projects, no multi-targeting.
   `RuntimeIdentifiers` is `win-x64` in the application. The application is Windows only, it is a
   Windows Forms executable, and the test project has to carry the same `-windows` framework to be
   allowed to reference it.
